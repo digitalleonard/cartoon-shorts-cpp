@@ -1,0 +1,16 @@
+name: Linux build and test render
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg g++
+      - run: |
+          cd skills/cartoon-shorts-cpp && bash setup.sh
+          for look in painted-town thick-ink dark-heist; do
+            CARTOON_FILMS=$PWD/../../films bash new_story.sh $look $look
+            (cd ../../films/$look && ./build.sh example && bin/example render . 3 3 --words example_words.tsv --w 270 --ss 1 && ffprobe -v error -show_entries stream=width,height,nb_frames -of csv s03.mp4)
+          done

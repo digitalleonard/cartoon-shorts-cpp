@@ -1,0 +1,13 @@
+{
+  "name": "cartoon-shorts-cpp",
+  "owner": {
+    "name": "Creator Frame"
+  },
+  "plugins": [
+    {
+      "name": "cartoon-shorts-cpp",
+      "source": "./",
+      "description": "Cartoon Shorts drawn by a small C++ engine, with a free local voice, captions, music and sound effects."
+    }
+  ]
+}

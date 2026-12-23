@@ -1,0 +1,15 @@
+{
+  "name": "cartoon-shorts-cpp",
+  "version": "1.0.0",
+  "description": "Makes vertical cartoon Shorts from true stories with a small C++ renderer, or matches the look, camera and pacing of your own sample videos. No video generator, no credits.",
+  "author": {
+    "name": "Creator Frame"
+  },
+  "license": "MIT",
+  "keywords": [
+    "youtube-shorts",
+    "animation",
+    "cartoon",
+    "cpp"
+  ]
+}

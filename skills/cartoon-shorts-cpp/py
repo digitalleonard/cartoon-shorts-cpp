@@ -1,0 +1,3 @@
+#!/bin/bash
+# runs Python with this skill's own libraries
+exec "${CARTOON_HOME:-$HOME/.cartoon-shorts-cpp}/venv/bin/python" "$@"

@@ -1,0 +1,76 @@
+{
+ "note": "The three built-in looks in numbers.",
+ "painted-town": {
+  "wpm": 205,
+  "shot_s": "2-3 per picture, joined by 0.4 s camera flights",
+  "still_frames_pct": 4.8,
+  "line_px": {
+   "outer": 6,
+   "inner": 3,
+   "world": 2
+  },
+  "shadow": "#54546c purple",
+  "light": "noon, upper left",
+  "saturation": 0.28,
+  "palette": [
+   "#54546c",
+   "#cccce4",
+   "#e4e4e4",
+   "#ccb49c",
+   "#1f7a35",
+   "#f08c1e",
+   "#58b7ea",
+   "#f2c21a"
+  ],
+  "captions": "1 word, Title Case, white, black edge, y 0.77"
+ },
+ "thick-ink": {
+  "wpm": 194,
+  "shot_s": 5.4,
+  "still_frames_pct": 10,
+  "line_px": {
+   "outer": 10,
+   "inner": 4,
+   "world": 4
+  },
+  "shadow": "#54385c hard edge",
+  "light": "low sun, right",
+  "saturation": 0.4,
+  "palette": [
+   "#e4540c",
+   "#549ce4",
+   "#e4cc84",
+   "#e4b46c",
+   "#1f8f86",
+   "#6c5454",
+   "#f4f1e6",
+   "#c4201c"
+  ],
+  "captions": "2 words, lower case, white, y 0.70"
+ },
+ "dark-heist": {
+  "wpm": 183,
+  "shot_s": 1.6,
+  "still_frames_pct": 1.0,
+  "line_px": {
+   "outer": 5,
+   "inner": 3,
+   "world": 1.5
+  },
+  "shadow": "#0c0c14",
+  "light": "dim day or warm lamps at night, wet reflecting floor",
+  "saturation": 0.39,
+  "brightness": 79,
+  "palette": [
+   "#242424",
+   "#543c24",
+   "#3c2424",
+   "#0c243c",
+   "#9c846c",
+   "#fcfce4",
+   "#ffd84d",
+   "#b3151a"
+  ],
+  "captions": "1-3 words, white, numbers and key phrases yellow #ffe066, y 0.755"
+ }
+}
