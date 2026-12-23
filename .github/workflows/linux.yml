@@ -14,3 +14,4 @@ jobs:
             CARTOON_FILMS=$PWD/../../films bash new_story.sh $look $look
             (cd ../../films/$look && ./build.sh example && bin/example render . 3 3 --words example_words.tsv --w 270 --ss 1 && ffprobe -v error -show_entries stream=width,height,nb_frames -of csv s03.mp4)
           done
+          cd ../../films/thick-ink && printf 'gasp\t1\t0.5\nsnore\t2\t0.5\nwhoosh\t3\t0.4\n' > cues.tsv && ffmpeg -v error -y -f lavfi -i sine=200:d=8 voice.wav && bin/audio voice.wav cues.tsv 1 mix.wav && bin/audio --check mix.wav voice.wav

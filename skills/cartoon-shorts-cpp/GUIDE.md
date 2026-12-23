@@ -48,6 +48,7 @@ Camera from, camera to (position, target, angle), look number, sets, then what m
 - Check at full size at least once: small pictures inside pictures can look pixelated.
 - Put a set's banner or arch in its own Group, so it can be switched off where it covers a sign.
 - Give a repeated action a new job each time (new angle, sweat, lean, weather).
+- Check the sound of the finished file second by second, not just its average loudness. One broken sample in a sound effect once muted the second half of two films. `make.sh` now runs `bin/audio --check` and stops if any spoken second is silent.
 - Speed: draw the moment once and reuse it for every blur step, and let all shots share one queue of frames. That made the first three films about four times faster to render.
 - Invented figures creep in as on-screen labels. Read every label against the sources.
 
