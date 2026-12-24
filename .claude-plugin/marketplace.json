@@ -9,5 +9,6 @@
       "source": "./",
       "description": "Cartoon Shorts drawn by a small C++ engine, with a free local voice, captions, music and sound effects."
     }
-  ]
+  ],
+  "description": "Vertical cartoon Shorts from true stories, drawn by a small C++ engine on your own computer."
 }

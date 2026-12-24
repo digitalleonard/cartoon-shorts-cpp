@@ -1,0 +1,2 @@
+#pragma once
+inline Group bunting(V3 a, V3 b, int n = 10, float sag = .6f) { Group g; vector<V3> c; for (int i = 0; i <= n; i++) { float k = i / (float)n; c.push_back(mix(a, b, k) + V3{0, -sag * 4 * k * (1 - k), 0}); } g.add(tube(c, .018f, 5), M34{}, M(0xf4efe4)); uint32_t cs[4] = {0xe23b2e, 0xf4c21f, 0x2f7fc2, 0xf6f3ea}; V3 d = norm(b - a); float yaw = std::atan2(-d.z, d.x); for (int i = 0; i < n; i++) g.add(slab({{-.17f, 0}, {.17f, 0}, {0, -.42f}}, .02f), T((c[i] + c[i + 1]) * .5f) * RY(yaw), M(cs[i & 3], PLAIN, 1, TWOSIDE)); return g; }

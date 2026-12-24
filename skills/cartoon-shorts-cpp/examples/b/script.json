@@ -1,5 +1,5 @@
 {
- "title": "Why He Cut His Own Elevator Rope",
+ "title": "Why This Hotel Was Lifted With The Guests Inside",
  "voice": "am_puck",
  "speed": 1.13,
  "lead": 0.05,
@@ -7,63 +7,52 @@
  "gap": 0.12,
  "lines": [
   {
-   "text": "This man had his own elevator rope cut, while he was standing on it. On purpose."
+   "text": "This whole hotel was lifted six feet into the air. With the guests still inside."
   },
   {
-   "text": "See, it's the eighteen fifties, and nobody trusts an elevator. When the rope snaps, everything drops."
+   "text": "It's Chicago, eighteen fifty four. The city is built on a swamp, and the water has nowhere to go. Cholera kills six percent of the people."
   },
   {
-   "text": "So buildings stay short. And the top floor is the cheap one, because of all the stairs."
+   "text": "They need drains under the streets. But the ground is too low."
   },
   {
-   "text": "Elisha Otis works at a bed factory, and his job is to get heavy machines upstairs, without killing anybody."
+   "text": "So the engineers come up with a plan that sounds insane. Bury the streets, and lift the buildings."
   },
   {
-   "text": "So he takes an old wagon spring, and bolts it on top of the platform."
+   "text": "They start with one. Four stories of brick, seven hundred and fifty tons. They slide two hundred jacks underneath, and men turn the screws, a little at a time."
   },
   {
-   "text": "Then he lines both sides of the shaft with steel teeth."
+   "text": "And it goes up. Without a crack."
   },
   {
-   "text": "Rope tight? The spring stays bent, and slides right past them."
+   "text": "So they get braver. Half a city block. Six hundred men, six thousand jacks, five days. And the shops never close."
   },
   {
-   "text": "Rope gone? The spring snaps open, straight into the teeth."
+   "text": "Then comes the Tremont House. Six stories, full of rich guests."
   },
   {
-   "text": "It works. He sells a couple. And then, nothing. Nobody believes him."
+   "text": "Five hundred men hide in covered trenches, and turn, and turn."
   },
   {
-   "text": "So in eighteen fifty four, he goes to the world's fair in New York."
+   "text": "Upstairs, people sleep, and eat, and notice nothing."
   },
   {
-   "text": "He rides his platform up, high above the crowd. And he orders the rope cut. With an axe."
+   "text": "But one guest is confused. Every day, the front steps get steeper."
   },
   {
-   "text": "Chop."
+   "text": "And the windows that used to be at his eye level? Now they're above his head."
   },
   {
-   "text": "The crowd gasps. The platform drops... a few inches. And stops."
+   "text": "He wasn't shrinking. His hotel was going up."
   },
   {
-   "text": "All safe, he tells them. All safe."
+   "text": "And the old wooden buildings? They rolled them across town, with the shops still open."
   },
   {
-   "text": "Three years later, a New York store opens the first passenger elevator."
-  },
-  {
-   "text": "And buildings start to grow. Ten floors. Fifty. A hundred."
-  },
-  {
-   "text": "And the top floor, the one nobody wanted? Now it's the penthouse."
-  },
-  {
-   "text": "All because one man cut his own rope."
+   "text": "Chicago was stuck in the mud. So it picked itself up."
   }
  ],
  "sources": [
-  "https://www.asme.org/topics-resources/content/elisha-graves-otis",
-  "https://en.wikipedia.org/wiki/Elisha_Otis",
-  "https://time.com/4700084/elevator-patent-history-otis-safety"
+  "https://en.wikipedia.org/wiki/Raising_of_Chicago"
  ]
 }

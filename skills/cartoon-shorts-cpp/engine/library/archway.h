@@ -1,0 +1,2 @@
+#pragma once
+inline Group archway(float w_, float h_, uint32_t c, float d = .5f) { Group g; vector<V3> a; for (int s : {-1, 1}) { g.add(box(.42f, h_, d), T(s * w_ / 2, h_ / 2, 0), paint(c, MARBLE, 1.4f)); g.add(box(.62f, .22f, d + .2f), T(s * w_ / 2, h_, 0), paint(c)); g.add(box(.62f, .3f, d + .2f), T(s * w_ / 2, .15f, 0), paint(c)); } for (int i = 0; i < 12; i++) { float u = PI * (i + .5f) / 12; g.add(box(w_ * .145f, .46f, d), T(std::cos(u) * w_ / 2, h_ + std::sin(u) * w_ / 2, 0) * RZ(u - PI / 2), paint(c, MARBLE, 1.4f)); } return g; }

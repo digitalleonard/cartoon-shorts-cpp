@@ -31,6 +31,12 @@ inline float eio(float k) { k = clamp(k); return k < .5f ? 4 * k * k * k : 1 - s
 inline float eo(float k) { k = 1 - clamp(k); return 1 - k * k * k; } inline float ei(float k) { k = clamp(k); return k * k * k; }
 inline float bounce(float k, float s = 1.7f) { k = clamp(k); float q = k - 1; return 1 + (s + 1) * q * q * q + s * q * q; }
 inline float spring(float t, float f = 3.2f, float d = 6.f) { return t <= 0 ? 0 : 1 - std::exp(-d * t) * std::cos(2 * PI * f * t); }
+// time curves by control points, like a design tool. Movement rules follow the continuous-camera guide by LABS (github.com/paullabs)
+inline float bezT(float x, float x1, float y1, float x2, float y2) { if (x <= 0) return 0; if (x >= 1) return 1; float u = x; for (int i = 0; i < 8; i++) { float q = 1 - u, f = 3 * x1 * u * q * q + 3 * x2 * u * u * q + u * u * u - x, d = 3 * x1 * q * q + 6 * (x2 - x1) * u * q + 3 * (1 - x2) * u * u; if (std::fabs(d) < 1e-4f) break; u = clamp(u - f / d); } float lo = 0, hi = 1; { float q = 1 - u, f = 3 * x1 * u * q * q + 3 * x2 * u * u * q + u * u * u; if (std::fabs(f - x) > 1e-3f) for (int i = 0; i < 22; i++) { u = (lo + hi) / 2; q = 1 - u; (3 * x1 * u * q * q + 3 * x2 * u * u * q + u * u * u < x ? lo : hi) = u; } } float q = 1 - u; return 3 * y1 * u * q * q + 3 * y2 * u * u * q + u * u * u; }
+inline float peak(float k) { return bezT(k, .825f, 0, .15f, 1); } // change of framing: slow, fast, long brake
+inline float softPeak(float k) { return bezT(k, .695f, 0, .29f, 1); } // pushes, joined moves
+inline float longBrake(float k) { return bezT(k, .35f, 0, 0, 1); } // things arriving
+inline float settle(float k, float over = .12f, float swings = 2) { if (k <= 0) return 0; if (k >= 1) return 1; const float c = .42f; if (k < c) { float u = k / c; return (1 + over) * u * u * (3 - 2 * u); } float u = (k - c) / (1 - c); return 1 + over * std::cos(PI * (swings * u)) * (1 - u) * (1 - u); } // faces 8-14 %, words 4-6 %
 inline float bump(float t, float w) { return t < 0 || t > w ? 0 : std::sin(PI * t / w); }
 // affine transform, 3 rows of 4
 struct M34 { float m[3][4] = {{1, 0, 0, 0}, {0, 1, 0, 0}, {0, 0, 1, 0}}; };

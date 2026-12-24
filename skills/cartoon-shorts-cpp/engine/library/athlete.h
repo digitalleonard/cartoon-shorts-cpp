@@ -1,0 +1,2 @@
+#pragma once
+inline Dude athlete(int i) { Dude d; d.style = 0; d.seed = 20 + i; d.outfit = RUNNER; uint32_t c[5] = {0xe0392b, 0x2f9e5b, 0xf2b51e, 0x8a4fb0, 0x1f9fc4}; d.body = hex(c[i % 5]); d.body2 = hex(0x20222b); d.hair = (int[]){CURLY, SHORT, PARTED, SHORT, CURLY}[i % 5]; d.hairC = hex((uint32_t[]){0x2a1c18, 0x8a5a2a, 0x1b1717, 0xb9772f, 0x5b3a22}[i % 5]); d.num = std::to_string(3 + i * 11); d.hgt = 1.85f; d.wide = .9f; d.must = i % 5 == 1; return d; }

@@ -1,0 +1,2 @@
+#pragma once
+inline void framed(Group& g, const Canvas* c, float wd, float ht, const M34& x, uint32_t gold = 0xb8862e, bool pic_ = true) { Mat m = shiny(gold, .25f, .5f); for (int s : {-1, 1}) { g.add(box(.14f, ht + .28f, .12f), x * T(s * (wd / 2 + .07f), 0, .05f), m); g.add(box(wd, .14f, .12f), x * T(0, s * (ht / 2 + .07f), .05f), m); } if (pic_) { board(g, c, wd, ht, x * T(0, 0, .02f)); g.add(box(wd, ht, .02f), x, paint(0x2a1a10)); } }

@@ -11,7 +11,7 @@ A Claude Code skill that turns true stories into vertical cartoon Shorts. Flat c
 | | Good for | Example in the box |
 |---|---|---|
 | `painted-town` | races, jobs, small-town stories | the 61-year-old farmer who won a 544-mile race |
-| `thick-ink` | inventions, engineering | the man who had his own elevator rope cut |
+| `thick-ink` | inventions, engineering | the Chicago hotel lifted six feet with the guests inside |
 | `dark-heist` | thefts, mysteries | the plumber who let the Mona Lisa thief out |
 
 You can also hand Claude a sample video and ask for the same look, camera and pacing with your own story. It measures the sample first: cuts, movement, colours, speech speed. It copies the style, never the characters or the script.
@@ -46,9 +46,10 @@ On a 10-core Mac, a 70-second film takes about 15 seconds to render as a half-si
 ## Inside
 
 - 12 expressions with separate brows, eyes and mouths, blinking, eyes that move before the head
-- streets, roads, a farm, a factory, a museum, an apartment, a train station and a box of props
+- a library with one file per character and object: streets, a farm, a hotel on screw jacks, a museum, vehicles, crowds
+- tools that measure a sample's outline and light, chart how a script pulls you along, draw every expression as a sheet, and check the camera never stops
 - 40 or so sound effects and three music styles, made by formula, so there is nothing to license
-- `GUIDE.md`: the 11 steps, and what went wrong on the first three films
+- `GUIDE.md`: the 12 steps, the movement rules, and what went wrong on the first films
 
 ## Limits
 
@@ -57,5 +58,7 @@ It suits cartoons, not realistic video. Captions cover English letters. Claude c
 ## Licence
 
 MIT. The fonts (Inter, Anton, Playfair Display, Caveat) are under the SIL Open Font License, copies in `skills/cartoon-shorts-cpp/fonts`. The voice is Kokoro-82M (Apache 2.0), downloaded separately.
+
+The step order and movement rules were learned from the free guide by [LABS](https://github.com/paullabs/historias-em-codigo). None of its code, art or stories are in here.
 
 Made by [Creator Frame](https://www.youtube.com/@CreatorFrame01).

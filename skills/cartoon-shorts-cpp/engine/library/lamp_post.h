@@ -1,0 +1,2 @@
+#pragma once
+inline Group lampPost(bool on = false, float h_ = 4.2f) { Group g; g.add(cyl(.09f, .06f, h_, 10), T(0, h_ / 2, 0), M(0x23262b)); g.add(cyl(.2f, .12f, .3f, 12), T(0, .15f, 0), M(0x23262b)); g.add(cyl(.14f, .22f, .5f, 6), T(0, h_ + .22f, 0), on ? glow(0xffe0a0, 1.7f) : shiny(0xe8edf0, .4f)); g.add(cyl(.26f, .05f, .2f, 6), T(0, h_ + .57f, 0), M(0x23262b)); if (on) g.L.push_back({{0, h_ + .2f, 0}, V3{1.5f, 1.05f, .55f}, 11}); return g; }
